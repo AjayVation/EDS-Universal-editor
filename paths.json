@@ -1,6 +1,8 @@
 {
   "mappings": [
     "/content/vation-eds-blogs/:/",
+    "/content/vation-eds-blogs/blogs:/blogs",
+    "/content/vation-eds-blogs/about:/about",
     "/content/vation-eds-blogs/configuration:/.helix/config.json",
     "/content/vation-eds-blogs/metadata:/metadata.json"
   ],
